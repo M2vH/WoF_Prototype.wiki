@@ -1,1 +1,1 @@
-Also *visit the website* [here](https://m2vh.github.io/WoF_Prototype/)
+Also **visit the website** [here](https://m2vh.github.io/WoF_Prototype/)
